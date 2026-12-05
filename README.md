@@ -5,3 +5,7 @@
 
 * [Give me 31 minutes, I will make PyTorch click forever](https://www.youtube.com/watch?v=K1ksiPHfgVs)
 * [Build & Train a GLM-5.3-Flash Model From Scratch with Python](https://www.youtube.com/watch?v=-gfgQfw2g_E)
+
+----
+
+* https://online.stanford.edu/programs/robotics-and-autonomous-systems-graduate-certificate#program-courses 
