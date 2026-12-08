@@ -9,3 +9,8 @@
 ----
 
 * https://online.stanford.edu/programs/robotics-and-autonomous-systems-graduate-certificate#program-courses 
+
+
+----
+
+* https://www.youtube.com/watch?v=SupFHGbytvA&list=PL_iWQOsE6TfVYGEGiAOMaOzzv41Jfm_Ps 
